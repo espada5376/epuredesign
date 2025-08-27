@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Épure Intérieurs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    body {
+      background-color: #F7F5F2;
+      color: #2E2E2E;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    header {
+      padding: 4rem 2rem;
+      text-align: center;
+      background: linear-gradient(to right, #F7F5F2, #D7C4A3);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: #2E2E2E;
+    }
+
+    header p {
+      font-size: 1.4rem;
+      color: #555;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2.5rem;
+      padding: 1.5rem 0;
+      background-color: #fff;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #2E2E2E;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background-color: #CBA135;
+      bottom: -4px;
+      left: 0;
+      transition: width 0.3s;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 3rem 1rem;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #CBA135;
+    }
+
+    section p, section li {
+      font-size: 1.1rem;
+      color: #333;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 1rem;
+    }
+
+    ul li::before {
+      content: '\2022';
+      color: #CBA135;
+      font-weight: bold;
+      display: inline-block;
+      width: 1em;
+      margin-left: -1em;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    .cta {
+      background-color: #CBA135;
+      color: white;
+      padding: 3rem;
+      text-align: center;
+      margin: 3rem 0;
+      border-radius: 12px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .cta h2 {
+      margin-bottom: 1rem;
+      font-size: 2rem;
+    }
+
+    .cta p {
+      font-size: 1.1rem;
+    }
+
+    form {
+      margin-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      max-width: 500px;
+      margin-inline: auto;
+    }
+
+    form input, form textarea {
+      padding: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    form button {
+      padding: 1rem;
+      background-color: #2E2E2E;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    form button:hover {
+      background-color: #555;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #666;
+      background-color: #F7F5F2;
+      border-top: 1px solid #ddd;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+      }
+
+      .cta {
+        padding: 2rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="fade-in">
+    <h1>Épure Intérieurs</h1>
+    <p>Sculpter vos espaces avec élégance et fonctionnalité</p>
+  </header>
+
+  <nav class="fade-in">
+    <a href="#apropos">À propos</a>
+    <a href="#realisations">Réalisations</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="apropos" class="fade-in">
+    <h2>À propos</h2>
+    <p>Nous sommes une agence d’architecture intérieure spécialisée dans la création d’espaces harmonieux et sur mesure. Notre approche minimaliste vise à révéler l’essence des volumes, des matières et de la lumière.</p>
+  </section>
+
+  <section id="realisations" class="fade-in">
+    <h2>Nos Réalisations</h2>
+    <p>Une sélection de projets résidentiels et professionnels où design rime avec confort et raffinement.</p>
+    <div class="gallery">
+      <img src="False Bay Residence and Writer's Cabin by Olson Kundig - Interiors by Geremia Design.jpeg" alt="Projet 1">
+      <img src="télécharger (5).jpeg" alt="Projet 2">
+      <img src="télécharger (4).jpeg" alt="Projet 3">
+    </div>
+  </section>
+
+  <section id="services" class="fade-in">
+    <h2>Nos Services</h2>
+    <ul>
+      <li>Conception d’espace</li>
+      <li>Rénovation intérieure</li>
+      <li>Conseil déco</li>
+      <li>Visualisation 3D</li>
+      <li>Accompagnement chantier</li>
+    </ul>
+  </section>
+
+  <section class="cta fade-in" id="contact">
+    <h2>Parlons de votre projet</h2>
+    <p>Contactez-nous pour un premier échange gratuit et sans engagement.</p>
+    <form id="contact-form">
+      <input type="text" placeholder="Votre nom" required>
+      <input type="email" placeholder="Votre email" required>
+      <textarea placeholder="Votre message" rows="5" required></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <footer class="fade-in">
+    &copy; 2025 Épure Intérieurs. Tous droits réservés.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+  (function () {
+    emailjs.init({
+      publicKey: "fJW2mcK0N3UggzRLW",
+    });
+  })();
+</script>
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, {
+      threshold: 0.1
+    });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+    // Formulaire EmailJS (à compléter avec tes identifiants)
+    
+
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert("Message envoyé avec succès !");
+    });
+  </script>
+</body>
+</html>
